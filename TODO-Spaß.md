@@ -1,19 +1,3 @@
-## git crashcourse
-	- niemals in den Master pushen
-	- wir mergen zusammen wenn wir physikalisch alle zusammen sind
-
-##### branch wechseln
-	git checkout <branchname>
-
-##### wie commite ich? im sinne von svn
-	1. git fetch
-	2. git status (was hat sich geändert)
-	3. git add <datei die sich geändert bzw, man hochladen will>
-	4. git commit -m "Kommentar"
-	5. git push origin <branch-name>
-
-##### wenn sich was im master ändert
-	-> Änderungen in den eigenenen branch übernehmen
 ## miau
 - Model Loader (Shuyi)
 	- Blender Modelle oder sonst was
