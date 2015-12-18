@@ -1,0 +1,3 @@
+- keine Striche sondern z.B. Punkte, Kommas
+- Outline
+- für parametrisierte Sachen (sollte einfacher sein)
