@@ -5,7 +5,7 @@
 - VBO (Vertex Buffer Object)
    + 0 vertices
    + 1 normalen
-   + 2 textur 
+   + 2 textur/uv-/st-Koordinaten
    + 3 tiefe
    + 4 ...
 
