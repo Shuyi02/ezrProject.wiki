@@ -19,7 +19,8 @@
    + Licht auf nem Kreis bewegen lassen mit Pfeiltasten
 
 ## Systemarchitektur
-- so wie auf dem Blatt
+- ~~so wie auf dem Blatt~~
+- wir haben schon alles :D
 
 ## TAMs 
 - finden
