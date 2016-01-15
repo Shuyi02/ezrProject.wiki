@@ -6,7 +6,7 @@
 
 ## Setup
 - Model Loader (Shuyi)
-   + Blender Modelle oder sonst was
+   + .obj Modelle mit uv Maps bitte
    + Loader schreiben evtl. Bibliothek
    + am besten als Klasse
    + benutzerfreundlich
@@ -16,24 +16,25 @@
 - Beleuchtung (Vero)
    + damit man was sieht
    + erstmal ganz normales shading
-   + Licht auf nem Kreis bewegen lassen mit Pfeiltasten
+   + Licht bewegen lassen mit Pfeiltasten
 
 ## Systemarchitektur
 - ~~so wie auf dem Blatt~~
 - wir haben schon alles :D
 
 ## TAMs 
-- finden
-- erstellen (Wir brauchen Striche)
-- nochmal etwas genauer verstehen was das paper meint
-- als OpenGL MipMap???
-- mit der Textur-Lade-Funktion verbinden?
+- finden/erstellen
+   + Achtung auf Nahtlosigkeit
+   + pro Graufarbton sind die level im durchschnitt im gleichen Ton
+- als OpenGL MipMap laden
+- mit der Textur-Lade-Funktion verbinden
 
 ## Single-pass-6-way blend
 - implementieren yay
 - Graustufen
 - für das Dreieck
-- evtl. ist das aber schon allgemein
+
+----------------------------------------------------------------
 
 ## Krümungs-Spaß
 - Tangenten?
