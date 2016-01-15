@@ -4,6 +4,19 @@
 - zusammen hinsetzen
 - Absprechen
 
+------------------------------------------------------------------------------
+# Hier sind wir jetzt
+
+## Krümungs-Spaß
+- Tangenten?
+- Gradienten?
+
+## Schlagschatten
+- ???
+
+
+-----------------------------------------------------------------
+# Das haben wir jetzt schon
 ## Setup
 - Model Loader (Shuyi)
    + .obj Modelle mit uv Maps bitte
@@ -33,13 +46,3 @@
 - implementieren yay
 - Graustufen
 - für das Dreieck
-
-----------------------------------------------------------------
-# Hier sind wir jetzt
-
-## Krümungs-Spaß
-- Tangenten?
-- Gradienten?
-
-## Schlagschatten
-- ???
