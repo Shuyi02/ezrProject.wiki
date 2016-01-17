@@ -8,11 +8,20 @@
 # Hier sind wir jetzt
 
 ## Krümungs-Spaß
+- Lapped Textures
+   + Flecken erstellen/finden?
+- Richtungsfeld berechnen
+- 1. Renderpass?
+   + Maske mit den Flecken auf dem Model in den Framebuffer
+- 2. Renderpass?
+   + Farbe entsteht indem Fragmentfarbe * Framebufferfarbe???
 - Tangenten?
 - Gradienten?
 
 ## Schlagschatten
-- ???
+- Schatten auch schraffieren?
+- Szene erstellen?
+- Shadow Map?
 
 
 -----------------------------------------------------------------
