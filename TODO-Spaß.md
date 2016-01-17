@@ -29,6 +29,12 @@
 - Tangenten?
 - Gradienten?
 
+
+- Richtungsfeld
+   + laut Praun et.al. (Lapped Texture) ist es ein Vektorfeld
+   + laut Herzman und Zorin ist es kein Vektorfeld
+   + -> ??????
+
 ## Schlagschatten
 - Schatten auch schraffieren?
 - Szene erstellen?
