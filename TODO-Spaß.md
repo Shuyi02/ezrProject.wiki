@@ -22,7 +22,8 @@
       * Alle Nachbar-Faces holen vom Punkt L aus, bis das entstehende Surface Patch SP so groß is wie Fleck T 
         (3 Constraints) 
       * Surface Patch SP kriegt eine Parametrisierung (evtl.?^^ -> ist das nicht das Richtungsfeld/Tagentenbasis? 
-        Das in den Texturraum übeführt wurde?)
+        Das in den Texturraum übeführt wird?)
+      * Durch den Vergleich von Tangentenbasis im Texturraum und den  Texturraumachsen kann das TP besser ausgerichtet werden (Achsen müssen parallel sein)
       * Optimierung der SP Parametrisierung
       * Merke wo der Fleck TP drauf geklatscht worden ist z.B. mit Textur Atlas oder (besser:) zur Laufzeit
       * Überprüfen ob ein Face vollständig bedeckt ist
