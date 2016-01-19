@@ -11,15 +11,22 @@
 - Lapped Textures Algorithmus Allgemein
    + Flecken erstellen/finden?
       * also einfach erstmal einen Blob oder einfach das Viereck
+      * Viereck?! Sonst würde es keinen Sinn machen, dass wir diesen fließenden Übergang in der Textur einbauen. 
+        (Wie heißt das nochmal? Kann ja hier vllt jemand ersetzen)
    + Richtungsfeld berechnen
-      * ganz einfache Variante: globales _up_ auf faces projezieren und Tangente berechnen
+      * ganz einfache Variante: globales _up_ auf faces projezieren und Tangente T berechnen
+      * Berechnung einer Tangentenbasis (S,T): Skalierungsfaktor S=TxN, dabei ist N die Oberflächennormale 
    + Schleife bis das komplette Mesh voll ist:
-      * nimm einen Fleck T und suche irgendeinen Punkt/Ort L, wo man den Fleck T drauf klatschen kann
-      * von L ausgesehen gehört der Punkt zu irgendeinem Face
-      * Alle Nachbar-Faces holen vom Punkt L aus, bis das entstehende Surface Patch S so groß is wie Fleck T
-      * Surface Patch S kriegt eine Parametrisierung (evtl.?^^)
-      * Merke wo der Fleck T drauf geklatscht worden ist z.B. mit Textur Atlas oder zur Laufzeit
-      
+      * nimm einen Fleck TP (Texture Patch) und suche irgendeinen Punkt/Ort L, wo man den Fleck T drauf klatschen kann
+      * von L ausgesehen gehört der Punkt zu irgendeinem Face (Dreieck)
+      * Alle Nachbar-Faces holen vom Punkt L aus, bis das entstehende Surface Patch SP so groß is wie Fleck T 
+        (3 Constraints) 
+      * Surface Patch SP kriegt eine Parametrisierung (evtl.?^^ -> ist das nicht das Richtungsfeld/Tagentenbasis? 
+        Das in den Texturraum übeführt wurde?)
+      * Optimierung der SP Parametrisierung
+      * Merke wo der Fleck TP drauf geklatscht worden ist z.B. mit Textur Atlas oder (besser:) zur Laufzeit
+      * Überprüfen ob ein Face vollständig bedeckt ist
+    
 
 - Lapped Texture angewendet auf Hatching (Hauptpaper)
 - 1. Renderpass?
