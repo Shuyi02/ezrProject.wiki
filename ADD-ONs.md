@@ -1,3 +1,4 @@
 - keine Striche sondern z.B. Punkte, Kommas
 - Outline
+- Schlagschatten/Schadowmap? 
 - für parametrisierte Sachen (sollte einfacher sein)
