@@ -13,10 +13,10 @@
 - Tangente bzw. Ausrichtung der Schraffur in eine bestimmte Richtung
 
 ## Krümmung
-- Principle Curvature berechnen -> also ein Direction Field
+- Principle Curvature + Principle Direction berechnen
    + Herzman und Zorin sagen, dass direction field keine Länge hat (also alles normalisiert)
    + aber das ist ja ok für erste, wir wollen ja, dass es sich zuerst krümmt
-- Wie berechnet man am besten Principle Curvature? :D das wird in keinem Hatching paper gesagt ^^
+- Wie berechnet man am besten Principle Curvature und Direction? :D das wird in keinem Hatching paper gesagt ^^
 - selbst nachschauen wie das geht
 
 ## Lapped Textures  Theoretisch
