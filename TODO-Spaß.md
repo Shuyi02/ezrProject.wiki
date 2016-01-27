@@ -10,9 +10,14 @@
 ## Vereinfachung von Lapped Textures
 - erstmal nix wachsen lassen
 - nur ein Dreieck/Face benutzen, was dann unser Patch ist :)
-- Tangente bzw. Ausrichtung der Schraffur in eine bestimmte Richtung [ ]
-- 
+- Tangente bzw. Ausrichtung der Schraffur in eine bestimmte Richtung
 
+## Krümmung
+- Principle Curvature berechnen -> also ein Direction Field
+   + Herzman und Zorin sagen, dass direction field keine Länge hat (also alles normalisiert)
+   + aber das ist ja ok für erste, wir wollen ja, dass es sich zuerst krümmt
+- Wie berechnet man am besten Principle Curvature? :D das wird in keinem Hatching paper gesagt ^^
+- selbst nachschauen wie das geht
 
 ## Lapped Textures  Theoretisch
 - Lapped Textures Algorithmus Allgemein
