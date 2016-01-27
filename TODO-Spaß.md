@@ -7,7 +7,14 @@
 ------------------------------------------------------------------------------
 # Hier sind wir jetzt
 
-## Krümungs-Spaß
+## Vereinfachung von Lapped Textures
+- erstmal nix wachsen lassen
+- nur ein Dreieck/Face benutzen, was dann unser Patch ist :)
+- Tangente bzw. Ausrichtung der Schraffur in eine bestimmte Richtung [ ]
+- 
+
+
+## Lapped Textures  Theoretisch
 - Lapped Textures Algorithmus Allgemein
    + Flecken erstellen/finden?
       * also einfach erstmal einen Blob oder einfach das Viereck
@@ -29,25 +36,12 @@
       * Überprüfen ob ein Face vollständig bedeckt ist
     
 
-- Lapped Texture angewendet auf Hatching (Hauptpaper)
+## Lapped Texture angewendet auf Hatching (Hauptpaper)
 - 1. Renderpass?
    + Maske mit den Flecken auf dem Model in den Framebuffer
 - 2. Renderpass?
    + Farbe entsteht indem Fragmentfarbe * Framebufferfarbe???
-- Tangenten?
-- Gradienten?
-
-
-- Richtungsfeld
-   + laut Praun et.al. (Lapped Texture) ist es ein Vektorfeld
-   + laut Herzman und Zorin ist es kein Vektorfeld
-   + -> ??????
-
-## Schlagschatten
-- Schatten auch schraffieren?
-- Szene erstellen?
-- Shadow Map?
-
+- Tangenten
 
 -----------------------------------------------------------------
 # Das haben wir jetzt schon
